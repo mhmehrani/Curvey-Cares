@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book an Appointment | Curvy Cares Beauty & Body Contouring</title>
+  <title>Boek een Afspraak | Curvy Cares Beauty & Body Contouring</title>
   <meta name="description"
-    content="Book your complimentary consultation or treatment at Curvy Cares, Riverside's premium body contouring and skincare salon. Fast, easy online booking.">
+    content="Boek uw gratis consult of behandeling bij Curvy Cares, Riverside's premium salon voor lichaamscontourering en huidverzorging. Snel en eenvoudig online boeken.">
   <link rel="stylesheet" href="style.css">
   <style>
     .booking-card {
@@ -137,10 +137,10 @@
       <a href="index.html" class="logo">Curvy <em>Cares</em></a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="treatments.html">Treatments</a>
-        <a href="before-after.html">Before &amp; After</a>
-        <a href="booking.html" class="active">Booking</a>
+        <a href="about.html">Over Ons</a>
+        <a href="treatments.html">Behandelingen</a>
+        <a href="before-after.html">Voor &amp; Na</a>
+        <a href="booking.html" class="active">Boeken</a>
       </nav>
       <div class="nav-cta">
         <a href="tel:+15552014488" class="nav-phone">
@@ -150,7 +150,7 @@
           </svg>
           (555) 201-4488
         </a>
-        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Nu Boeken</a>
         <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -159,10 +159,10 @@
   <section class="page-hero">
     <div class="container">
       <!-- <div class="breadcrumb"><a href="index.html">Home</a> / Booking</div> -->
-      <span class="eyebrow" style="justify-content:center;">Book Your Visit</span>
-      <h1>Let's find your first appointment</h1>
-      <p>Complete the form below and our team will confirm your appointment within one business day — or call us
-        directly to book right away.</p>
+      <span class="eyebrow" style="justify-content:center;">Boek Uw Bezoek</span>
+      <h1>Laten we uw eerste afspraak vinden</h1>
+      <p>Vul onderstaand formulier in en ons team bevestigt uw afspraak binnen één werkdag — of bel ons
+        direct om meteen te boeken.</p>
     </div>
   </section>
 
@@ -170,54 +170,54 @@
     <div class="container">
       <div class="grid-2" style="align-items:start;">
         <div class="booking-card reveal">
-          <h2 style="font-size:1.6rem;margin-bottom:6px;">Request an Appointment</h2>
-          <p style="margin-bottom:28px;">Fields marked with * are required. This form sends a request — we'll confirm
-            your exact time by phone or email.</p>
+          <h2 style="font-size:1.6rem;margin-bottom:6px;">Afspraak Aanvragen</h2>
+          <p style="margin-bottom:28px;">Velden met * zijn verplicht. Dit formulier stuurt een aanvraag — wij
+            bevestigen uw exacte tijdstip telefonisch of per e-mail.</p>
           <form
             onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='flex'; this.style.display='none';">
             <div class="form-row">
               <div class="field">
-                <label for="fname">First Name *</label>
+                <label for="fname">Voornaam *</label>
                 <input type="text" id="fname" name="fname" required placeholder="Jane">
               </div>
               <div class="field">
-                <label for="lname">Last Name *</label>
+                <label for="lname">Achternaam *</label>
                 <input type="text" id="lname" name="lname" required placeholder="Doe">
               </div>
             </div>
             <div class="form-row">
               <div class="field">
-                <label for="email">Email Address *</label>
+                <label for="email">E-mailadres *</label>
                 <input type="email" id="email" name="email" required placeholder="jane@email.com">
               </div>
               <div class="field">
-                <label for="phone">Phone Number *</label>
+                <label for="phone">Telefoonnummer *</label>
                 <input type="tel" id="phone" name="phone" required placeholder="(555) 000-0000">
               </div>
             </div>
             <div class="form-row">
               <div class="field">
-                <label for="service">Treatment of Interest *</label>
+                <label for="service">Behandeling van Interesse *</label>
                 <select id="service" name="service" required>
-                  <option value="">Select a treatment</option>
-                  <option>Complimentary Consultation</option>
-                  <option>Body Contouring</option>
-                  <option>Slimming Treatment</option>
-                  <option>Advanced Skincare</option>
-                  <option>Not sure yet</option>
+                  <option value="">Selecteer een behandeling</option>
+                  <option>Gratis Consult</option>
+                  <option>Lichaamscontourering</option>
+                  <option>Afslankbehandeling</option>
+                  <option>Geavanceerde Huidverzorging</option>
+                  <option>Nog niet zeker</option>
                 </select>
               </div>
               <div class="field">
-                <label for="date">Preferred Date *</label>
+                <label for="date">Gewenste Datum *</label>
                 <input type="date" id="date" name="date" required>
               </div>
             </div>
             <div class="field">
-              <label for="notes">Anything we should know?</label>
+              <label for="notes">Iets dat wij moeten weten?</label>
               <textarea id="notes" name="notes"
-                placeholder="Tell us about your goals, or any questions you have before your visit."></textarea>
+                placeholder="Vertel ons over uw doelen, of eventuele vragen voorafgaand aan uw bezoek."></textarea>
             </div>
-            <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+            <button type="submit" class="btn btn-primary btn-block">Afspraak Aanvragen</button>
           </form>
           <div id="form-success" style="display:none;align-items:center;gap:16px;padding:20px 0;">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#B08D57" stroke-width="2"
@@ -226,25 +226,25 @@
               <path d="M9 12l2 2 4-4" />
             </svg>
             <div>
-              <b style="font-family:'Fraunces',serif;font-size:1.15rem;display:block;">Request received!</b>
-              <span style="color:var(--mocha-soft);font-size:.92rem;">Our team will contact you within one business day
-                to confirm your appointment.</span>
+              <b style="font-family:'Fraunces',serif;font-size:1.15rem;display:block;">Aanvraag ontvangen!</b>
+              <span style="color:var(--mocha-soft);font-size:.92rem;">Ons team neemt binnen één werkdag contact met
+                u op om uw afspraak te bevestigen.</span>
             </div>
           </div>
         </div>
 
         <div>
           <div class="booking-sidebar reveal">
-            <h3>Prefer to book by phone?</h3>
-            <p style="color:#D8C7BC;">Our front desk is happy to help you find the perfect appointment time.</p>
+            <h3>Liever telefonisch boeken?</h3>
+            <p style="color:#D8C7BC;">Onze receptie helpt u graag om het perfecte afspraaktijdstip te vinden.</p>
             <p style="margin-bottom:6px;"><a href="tel:+15552014488" style="font-size:1.3rem;">(555) 201-4488</a></p>
-            <p style="color:#D8C7BC;font-size:.85rem;">or email <a
+            <p style="color:#D8C7BC;font-size:.85rem;">of e-mail <a
                 href="mailto:hello@curvycares.com">hello@curvycares.com</a></p>
             <div style="height:1px;background:rgba(255,255,255,.15);margin:24px 0;"></div>
-            <h3 style="font-size:1rem;">Opening Hours</h3>
-            <div class="hours-row"><span>Monday – Friday</span><span>9:00 AM – 7:00 PM</span></div>
-            <div class="hours-row"><span>Saturday</span><span>9:00 AM – 5:00 PM</span></div>
-            <div class="hours-row" style="border-bottom:none;"><span>Sunday</span><span>Closed</span></div>
+            <h3 style="font-size:1rem;">Openingstijden</h3>
+            <div class="hours-row"><span>Maandag – Vrijdag</span><span>9:00 – 19:00</span></div>
+            <div class="hours-row"><span>Zaterdag</span><span>9:00 – 17:00</span></div>
+            <div class="hours-row" style="border-bottom:none;"><span>Zondag</span><span>Gesloten</span></div>
           </div>
         </div>
       </div>
@@ -258,12 +258,12 @@
   <section class="section section--cream">
     <div class="container grid-2">
       <div class="reveal">
-        <span class="eyebrow">What to Expect</span>
-        <h2>Your first visit, step by step</h2>
+        <span class="eyebrow">Wat U Kunt Verwachten</span>
+        <h2>Uw eerste bezoek, stap voor stap</h2>
         <div>
           <div style="position:relative;">
             <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&q=80"
-              alt="Curvy Cares salon interior with soft, calming decor"
+              alt="Interieur van Curvy Cares salon met zachte, rustgevende decoratie"
               style="border-radius:var(--radius-organic-2);box-shadow:var(--shadow-soft);">
           </div>
         </div>
@@ -271,23 +271,23 @@
       <div class="reveal">
         <ul class="steps-list">
           <li>
-            <div><b>Book online or by phone</b>
-              <p>Choose a treatment or start with a complimentary consultation — whichever feels right.</p>
+            <div><b>Boek online of telefonisch</b>
+              <p>Kies een behandeling of begin met een gratis consult — wat het beste bij u past.</p>
             </div>
           </li>
           <li>
-            <div><b>Meet your specialist</b>
-              <p>We'll discuss your goals, assess your skin or body, and answer every question.</p>
+            <div><b>Ontmoet uw specialist</b>
+              <p>Wij bespreken uw doelen, beoordelen uw huid of lichaam en beantwoorden al uw vragen.</p>
             </div>
           </li>
           <li>
-            <div><b>Receive your personalised plan</b>
-              <p>A clear treatment plan, timeline and price — no pressure to commit on the spot.</p>
+            <div><b>Ontvang uw persoonlijke plan</b>
+              <p>Een duidelijk behandelplan, tijdlijn en prijs — geen druk om ter plekke te beslissen.</p>
             </div>
           </li>
           <li>
-            <div><b>Begin your programme</b>
-              <p>Relax in our private treatment rooms and start seeing progress from the first sessions.</p>
+            <div><b>Start uw programma</b>
+              <p>Ontspan in onze private behandelkamers en zie al vanaf de eerste sessies vooruitgang.</p>
             </div>
           </li>
         </ul>
@@ -300,25 +300,25 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logo">Curvy <em>Cares</em></div>
-          <p style="color:#B29E90;font-size:.9rem;max-width:280px;">A premium body contouring and skincare studio in
-            Riverside, CA — dedicated to gentle, personalised care and visible results.</p>
+          <p style="color:#B29E90;font-size:.9rem;max-width:280px;">Een premium lichaamscontourering- en
+            huidverzorgingsstudio in Riverside, CA — toegewijd aan zachte, persoonlijke zorg en zichtbare resultaten.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>Ontdek</h4>
           <ul>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="treatments.html">Treatments</a></li>
-            <li><a href="before-after.html">Before &amp; After</a></li>
-            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">Over Ons</a></li>
+            <li><a href="treatments.html">Behandelingen</a></li>
+            <li><a href="before-after.html">Voor &amp; Na</a></li>
+            <li><a href="booking.html">Boeken</a></li>
           </ul>
         </div>
         <div>
-          <h4>Treatments</h4>
+          <h4>Behandelingen</h4>
           <ul>
-            <li><a href="treatments.html#contouring">Body Contouring</a></li>
-            <li><a href="treatments.html#slimming">Slimming Treatments</a></li>
-            <li><a href="treatments.html#skincare">Advanced Skincare</a></li>
-            <li><a href="treatments.html#wellness">Wellness Add-ons</a></li>
+            <li><a href="treatments.html#contouring">Lichaamscontourering</a></li>
+            <li><a href="treatments.html#slimming">Afslankbehandelingen</a></li>
+            <li><a href="treatments.html#skincare">Geavanceerde Huidverzorging</a></li>
+            <li><a href="treatments.html#wellness">Wellness Extra's</a></li>
           </ul>
         </div>
         <div>
@@ -331,8 +331,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Curvy Cares Beauty &amp; Body Contouring Studio. All rights reserved.</span>
-        <span>Riverside, California</span>
+        <span>© 2026 Curvy Cares Beauty &amp; Body Contouring Studio. Alle rechten voorbehouden.</span>
+        <span>Riverside, Californië</span>
       </div>
     </div>
   </footer>
